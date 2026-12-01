@@ -1,0 +1,10 @@
+version: 2.0
+shards:
+  ameba:
+    git: https://github.com/crystal-ameba/ameba.git
+    version: 1.7.0
+
+  kebab:
+    git: https://github.com/danielgilchrist/kebab.git
+    version: 0.1.0+git.commit.bd306fbda60c83ae60c8df958d1b359d564f8f23
+
